@@ -116,7 +116,7 @@ Resolver esto requiere reglas de negocio adicionales que no están disponibles e
 
 ---
 
-## Conclusión
+## Conclusión //
 
 La solución prioriza:
 - decisiones explícitas,
